@@ -1,0 +1,20 @@
+{
+  "name": "pytest_accept",
+  "package": "pytest-accept",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_accept للغة APL",
+  "description": "مكتبة pytest_accept للغة APL. كلمات عربية للغة APL تلف حزمة pytest_accept.",
+  "entry": "pytest_accept_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-accept"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_accept"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_accept"
+}
