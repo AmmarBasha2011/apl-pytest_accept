@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة pytest_accept للغة APL
 
 مكتبة pytest_accept للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_accept`.
